@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản trị</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Trang Quản Trị (Admin)</h2>
+    <button id="logoutBtn">Đăng xuất</button>
+
+    <h3>👥 Quản lý Người dùng</h3>
+    <form id="userForm">
+      <input type="text" id="name" placeholder="Họ tên" required>
+      <input type="email" id="userEmail" placeholder="Email" required>
+      <select id="role">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+      <button type="submit" id="userSubmit">Thêm</button>
+    </form>
+    <table>
+      <thead>
+        <tr><th>Họ tên</th><th>Email</th><th>Vai trò</th><th>Hành động</th></tr>
+      </thead>
+      <tbody id="userList"></tbody>
+    </table>
+
+    <h3>🛒 Quản lý Sản phẩm</h3>
+    <form id="productForm">
+      <input type="text" id="productName" placeholder="Tên sản phẩm" required>
+      <input type="number" id="price" placeholder="Giá" required>
+      <input type="text" id="description" placeholder="Mô tả">
+      <input type="text" id="image" placeholder="URL Ảnh">
+      <button type="submit" id="productSubmit">Thêm</button>
+    </form>
+    <table>
+      <thead>
+        <tr><th>Tên</th><th>Giá</th><th>Mô tả</th><th>Ảnh</th><th>Hành động</th></tr>
+      </thead>
+      <tbody id="productList"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
